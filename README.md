@@ -67,9 +67,6 @@ git clone https://github.com/EllenVitorino/viagemVitorino.git
 5. Usar servidor local (opcional):
    - Com Python: `python -m http.server 8000` → abra http://localhost:8000
 
-6. Problemas comuns:
-   - Imagens não aparecem: verifique nomes e pasta `assets/images/`.
-   - CSS não carrega: verifique o caminho `css/style.css`.
 
 
 ## 🎯 Objetivo
